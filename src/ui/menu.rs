@@ -173,7 +173,7 @@ fn main_menu_setup(mut commands: Commands, asset_server: Res<AssetServer>) {
             children![
                 // Display the game name
                 (
-                    Text::new("Bevy Game Menu UI"),
+                    Text::new("Isometric Roguelike"),
                     TextFont {
                         font_size: 67.0,
                         ..default()

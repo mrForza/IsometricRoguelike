@@ -1,4 +1,3 @@
-// src/ui/mod.rs
 use bevy::prelude::*;
 
 mod splash;

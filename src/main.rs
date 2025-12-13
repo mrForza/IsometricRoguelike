@@ -1,4 +1,3 @@
-// src/main.rs
 mod state;
 mod ui;
 mod game;
@@ -36,5 +35,8 @@ fn main() {
 }
 
 fn setup_camera(mut commands: Commands) {
-    commands.spawn(Camera3d::default()); // or your isometric camera later
+    commands.spawn((
+        DespawnOnExit(GameState::Menu),
+        Camera3d::default(),
+    ));
 }
